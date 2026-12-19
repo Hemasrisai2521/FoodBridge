@@ -1,0 +1,123 @@
+{
+  "users": [
+    {
+      "id": "9537050f-5765-4b5a-8717-c09d13a20472",
+      "name": "FoodBridge Admin",
+      "email": "admin@foodbridge.demo",
+      "password": "$2a$10$d1pk8AoRhmTXFeOWQfnZPOI3TqER.OUopTORUE0AT/gSZwi6/EA7O",
+      "role": "admin",
+      "organization": "FoodBridge",
+      "location": "Vijayawada",
+      "verified": true,
+      "createdAt": "2026-12-18T15:07:29.089Z"
+    },
+    {
+      "id": "2c1fb9f5-fdc0-441a-a960-41cd503a2016",
+      "name": "Green Leaf Restaurant",
+      "email": "donor@foodbridge.demo",
+      "password": "$2a$10$waQmwujtlnowspBHtjyjjOOVMmMnrvwX923WgZXObNFCcQ6Mu1yby",
+      "role": "donor",
+      "organization": "Green Leaf Restaurant",
+      "location": "Vijayawada",
+      "verified": true,
+      "createdAt": "2026-12-18T15:07:29.165Z"
+    },
+    {
+      "id": "44a836e6-3447-43cb-b31d-44f1c0782314",
+      "name": "Hope Foundation",
+      "email": "ngo@foodbridge.demo",
+      "password": "$2a$10$SzmHpkZFiUO.MeYOdduloe/pgxZnN1JNI5BaxZXpI19/gaj5Aw9fK",
+      "role": "ngo",
+      "organization": "Hope Foundation",
+      "location": "Vijayawada",
+      "verified": true,
+      "createdAt": "2026-12-18T15:07:29.241Z"
+    },
+    {
+      "id": "9d966b77-b4be-4204-a754-0e391453d41b",
+      "name": "Volunteer Ravi",
+      "email": "volunteer@foodbridge.demo",
+      "password": "$2a$10$rpBkhY1NY50cuYxYc6ac.eWnzpkO3FS27KgKAoRQ2ItKoAD/izshu",
+      "role": "volunteer",
+      "organization": "Independent Volunteer",
+      "location": "Vijayawada",
+      "verified": true,
+      "createdAt": "2026-12-18T15:07:29.311Z"
+    },
+    {
+      "id": "a9f1350b-a22c-4c3d-bb92-24a8bf2a136d",
+      "name": "Hema Sri Sai",
+      "email": "hema@gmail.com",
+      "password": "$2a$10$/lN2thA0rT4MX7/EXHpNeOCJQA5X3mVjF6EHZ4Sa9v/osUVL.D3zK",
+      "role": "ngo",
+      "organization": "Amma Organization",
+      "location": "Guntur",
+      "verified": true,
+      "createdAt": "2026-12-18T15:08:35.569Z"
+    },
+    {
+      "id": "ac7e0a61-d9ea-43a5-8625-26c284ab9410",
+      "name": "Rishita",
+      "email": "rishi@gmail.com",
+      "password": "$2a$10$QFEujvT2NtH4ZyXrcdrIc.Rw1b.yR0Sh0bUuZF6wO69YHVZFAP5JO",
+      "role": "donor",
+      "organization": "Rishita",
+      "location": "Guntur",
+      "verified": true,
+      "createdAt": "2026-12-20T00:48:37.641Z"
+    },
+    {
+      "id": "896a0e50-6fd8-49d5-9a2c-4cd2e000db7f",
+      "name": "Gayathri",
+      "email": "gayathri@gmail.com",
+      "password": "$2a$10$j4CJXXjhRwweZPUnCE0qDOcfbsIEtW5tV9WVYLMmM4MEhQ5xrnwuW",
+      "role": "volunteer",
+      "organization": "Amma",
+      "location": "Guntur",
+      "verified": true,
+      "createdAt": "2026-12-20T00:49:52.896Z"
+    },
+    {
+      "id": "41fef9f0-7a72-4a77-977f-cb6d70180a5c",
+      "name": "Santhosh",
+      "email": "santhosh@gmail.com",
+      "password": "$2a$10$7wPQGhYlvIUAyLl1Jff9FuAFXuzxC6aQl/V0A14nO71j5iY6O9i3a",
+      "role": "donor",
+      "organization": "Santhosh",
+      "location": "Vijayawada",
+      "verified": true,
+      "createdAt": "2026-12-20T00:57:04.857Z"
+    },
+    {
+      "id": "54e38d67-e5ad-4006-ac5f-0fcb1d18e639",
+      "name": "Hemanth Kumar",
+      "email": "hemanth@gmail.com",
+      "password": "$2a$10$wvNdd8z41mFDjp7gpr4yXuH2K7y6Cy6xjIV5cEtzWx6Cc4r26tmEG",
+      "role": "volunteer",
+      "organization": "Hemanth Kumar",
+      "location": "Vijayawada",
+      "verified": true,
+      "createdAt": "2026-12-20T00:57:59.821Z"
+    }
+  ],
+  "donations": [
+    {
+      "id": "d8afd77c-2c80-4b48-b40c-09ff665b4ee8",
+      "donorId": "2c1fb9f5-fdc0-441a-a960-41cd503a2016",
+      "donorName": "Green Leaf Restaurant",
+      "foodName": "Vegetable rice meals",
+      "category": "Cooked meals",
+      "quantity": 25,
+      "unit": "meals",
+      "preparedAt": "2026-12-18T14:37:29.312Z",
+      "pickupDeadline": "2026-12-18T18:07:29.312Z",
+      "location": "Benz Circle, Vijayawada",
+      "notes": "Packed in sealed food-grade containers. Contains vegetables.",
+      "status": "available",
+      "acceptedBy": null,
+      "volunteerId": null,
+      "createdAt": "2026-12-18T15:07:29.312Z"
+    }
+  ],
+  "notifications": []
+}
